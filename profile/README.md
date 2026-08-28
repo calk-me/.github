@@ -15,4 +15,4 @@ with Kotlin Multiplatform and Compose Multiplatform.
 
 - [Visit calk.me](https://calk.me/)
 - [About Calk and Eli Petukhov](https://calk.me/about/)
-- [Read Calk's nutrition methodology](https://calk.me/methodology/)
+- [How Calk builds and tests its food data](https://calk.me/articles/how-calk-tests-its-food-data/)
